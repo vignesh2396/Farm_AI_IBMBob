@@ -24,7 +24,7 @@ pytest-benchmark==4.0.0
 
 # ─── Video Generation (slideshow script) ─────────────────────────────────────
 moviepy==1.0.3
-Pillow>=10.0.0
+Pillow==10.4.0
 imageio==2.34.0
 imageio-ffmpeg==0.4.9
 
